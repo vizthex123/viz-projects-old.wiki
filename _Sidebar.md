@@ -4,13 +4,21 @@
 * [[About Me]]
 
 ### Modpacks
+* [[Adrift]]
+* Alchemic Discovery (probably never gonna make that one, lol)
 * [[Aurora's Adventurer]]
 * [[Capitalia]]
-* [[Cyborg Runner|The Cyborg Runner]]
+* [[(The) Cyborg Runner|The Cyborg Runner]]
+* [[The Essence of Everything]]
+* [[Netherium]]
+* [[Phantom Factories]]
+* Husbandry Hollow (Still heavily WIP)
+* Husbandry Hollow 2 (Still heavily WIP)
 
 ### Mods
 * [[Aurorian Items]]
 * [[CoinCraft]]
+* [[The Essence of Everything (Mod)]]
 
 ### Scripts
 * There's a lot.
