@@ -9,7 +9,7 @@ For this modpack, I just combined my love for cyborgs, lore/story, and minecraft
 ## Trivia
 * The spawn area has several hidden secrets, and no one has found them all yet (that I know of at least)
 * This is one of two modpacks I've made that had a "revival", the other one being [Aurora's Adventurer.](https://github.com/vizthex123/viz-projects/wiki/Aurora's-Adventurer)
-* This was the first page to get a section for trivia and links. You can view the original page [here.](https://github.com/vizthex123/viz-projects/wiki/The-Cyborg-Runner/_history)
+* This was the first page to get a section for trivia and links. You can (sort of) view the original page [here.](https://github.com/vizthex123/viz-projects/wiki/The-Cyborg-Runner/_compare/6180488b829babedb987a4253647e86ab7233781?diff=unified)
 
 
 ## Links
