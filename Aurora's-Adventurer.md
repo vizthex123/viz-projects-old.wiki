@@ -19,6 +19,9 @@ It is quite bloated, but it's not bad.
 ### Links
 Project Page: https://www.curseforge.com/minecraft/modpacks/auroras-adventurer
 
+Lore: https://github.com/vizthex123/viz-projects/tree/main/auroras-adventurer/lore
+
+
 *Looking for the Aurorian Mod's wiki? (which I maintain, funnily enough) You can find it [here.](https://github.com/elseytd/TheAurorian/wiki)*
 
 *Looking for the Aurorian Items mod I made for this pack? You can find it [here](https://github.com/vizthex123/AurorianItems).*
