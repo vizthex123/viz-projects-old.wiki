@@ -4,6 +4,17 @@ Your main goal is to collect & sell enough materials to gather $1,000,000. After
 
 It's a bit more open and sandbox-ey than my other packs, but if you like Factorio (and/or think that Manufactio is too much); then this is probably the one for you.
 
+### Trivia
+* I didn't originally plan to make tutorial videos, but several people were confused about how things worked; so I decided to make some vids that covered various mechanics. (and also improved descriptions & whatnot)
+* I originally wanted to use [Modular Machinery](https://www.curseforge.com/minecraft/mc-mods/modular-machinery), but couldn't figure out how to get it working. I later used it in [Adrift](https://github.com/vizthex123/viz-projects/wiki/Adrift) though.
+* I went through several shop/currency mods before settling on [Admin Shop](https://www.curseforge.com/minecraft/mc-mods/admin-shop), as I had used it in a modpack whos name I can't remember (you were in a wasteland though, and kind of had to rebuild things if I remember correctly)
+* I had to re-balance the prices for items constantly, as well as fluids and power. At one point, someone filed an issue report stating they had won in just a few hours by making a Tier 7 solar panel, then selling all the power it made.
+* This is the only modpack I've made that has an official server. (the IP is `capitalia.modded.fun` if you want to join)
+* The first server we made for it was run by JonaB on the Discord, and it wasn't online very often due to it running off of his computer.
+* This modpack is what caused [BisectHosting](http://bisecthosting.com/) to partner with me. I received a message from one of the staff members, and decided it would be cool to do.
+* This page has the most trivia out of the entire wiki.
+
+### Links
 Project Page: https://www.curseforge.com/minecraft/modpacks/capitalia
 
 Tutorials I made: https://www.youtube.com/playlist?list=PLO_1VuIxogvx_aNvAET2NoX4HKQae2NAO
