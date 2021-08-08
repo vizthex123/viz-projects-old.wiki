@@ -21,4 +21,6 @@ Project Page: https://www.curseforge.com/minecraft/modpacks/auroras-adventurer
 
 *Looking for the Aurorian Mod's wiki? (which I maintain, funnily enough) You can find it [here.](https://github.com/elseytd/TheAurorian/wiki)*
 
+*Looking for the Aurorian Items mod I made for this pack? You can find it [here](https://github.com/vizthex123/AurorianItems).*
+
 *Got an issue to report about this pack? Do so [here.](https://github.com/vizthex123/viz-projects/issues) Don't forget to label it properly!*
