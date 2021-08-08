@@ -13,8 +13,10 @@ It is quite bloated, but it's not bad.
 * Elise (the developer of the Aurorian mod) is listed as the "mascot" on the CurseForge page (link below). Though I don't think she's noticed yet. (If you're curious, she figured out how to make PerfectSpawn work in any world - so I added her to the page)
 * This modpack went through [several iterations](https://www.curseforge.com/minecraft/modpacks/auroras-adventurer/files/all?filter-status=2&filter-game-version=) before finally being released, and was the first one to have a "revival update" later on.
 * This modpack was the first I made with copious amounts of CraftTweaker scripting.
+* This is the only modpack I've made that doesn't use ContentTweaker for its custom items.
 * I was originally going to use ContentTweaker for the custom items, but ended up making the [Aurorian Items](https://www.curseforge.com/minecraft/mc-mods/aurorian-items) mod instead (in MCreator, of all things...) since I couldn't figure out how to use it.
-* This page has the same number of trivia points as [[Capitalia's|Capitalia]] does.
+* This page has the most trivia out of the entire wiki.
+
 
 ### Links
 Project Page: https://www.curseforge.com/minecraft/modpacks/auroras-adventurer
