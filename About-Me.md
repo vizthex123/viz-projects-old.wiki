@@ -21,7 +21,9 @@ Think that's about all you'd care about. But ask me on Discord if you wanna know
 * I have several favourite mods. [NEI](https://www.curseforge.com/minecraft/mc-mods/notenoughitems)/[JEI](https://www.curseforge.com/minecraft/mc-mods/jei), [InventoryTweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks), and [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) are all tied for number 1.
 * As for content mods, I really can't decide. It kind of depends on the Minecraft version.
 * My favourite Minecraft version is 1.12.2 (hence why most of my packs are for it, lol), as it has a good variety of mods while also being semi-modern.
+* I prefer Forge over Fabric, hence why none of my packs use (and probably never will use) Fabric. This is due to almost no mods existing for Fabric, especially content ones I'd use to *actually* make a pack. Also I'd have to re-learn everything all over again, which is annoying af.
 * I *despise* how they broke everything with Minecraft 1.13 and up. Please fix it.
+
 
 
 ### Links
