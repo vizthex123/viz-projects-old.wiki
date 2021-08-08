@@ -6,4 +6,6 @@ It's a bit more open and sandbox-ey than my other packs, but if you like Factori
 
 Project Page: https://www.curseforge.com/minecraft/modpacks/capitalia
 
+Tutorials I made: https://www.youtube.com/playlist?list=PLO_1VuIxogvx_aNvAET2NoX4HKQae2NAO
+
 *Got an issue to report about this pack? Do so [here.](https://github.com/vizthex123/viz-projects/issues) Don't forget to label it properly!*
