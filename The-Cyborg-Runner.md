@@ -18,6 +18,6 @@ Project Page: https://www.curseforge.com/minecraft/modpacks/the-cyborg-runner
 
 DevPlay: https://www.youtube.com/playlist?list=PLO_1VuIxogvyNODNrRaDAaeiKfJIM8K-Q
 
-Lore: 
+Lore: https://github.com/vizthex123/viz-projects/tree/main/cyborg-runner/lore
 
 *Got an issue to report about this pack? Do so [here.](https://github.com/vizthex123/viz-projects/issues) Don't forget to label it properly!*
