@@ -12,6 +12,7 @@ It's a bit more open and sandbox-ey than my other packs, but if you like Factori
 * This is the only modpack I've made that has an official server. (the IP is `capitalia.modded.fun` if you want to join)
 * The first server we made for it was run by JonaB on the Discord, and it wasn't online very often due to it running off of his computer.
 * This modpack is what caused [BisectHosting](http://bisecthosting.com/) to partner with me. I received a message from one of the staff members, and decided it would be cool to do.
+* This is my 2nd most downloaded project of all time, after the original [[Essence of Everything.]]
 * This page has the most trivia out of the entire wiki.
 
 ### Links
