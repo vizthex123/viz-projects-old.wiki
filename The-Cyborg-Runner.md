@@ -1,0 +1,13 @@
+**The Cyborg Runner** is a story-based modpack where you play as an escaped convict, running from a group hellbent on killing you.
+
+You start in the Overworld, but quickly move into the [Alien Jungle](https://www.curseforge.com/minecraft/mc-mods/alien-jungle) - a hostile enviroment populated by enemies (and slime blocks).
+
+Your main goal is to take down the Cyborg Defamation Cause and its leader - Fredrick Defamont.
+
+For this modpack, I just combined my love for cyborgs, lore/story, and minecraft into one. It did take a [few iterations](https://www.curseforge.com/minecraft/modpacks/the-cyborg-runner/files/all?filter-status=2&filter-game-version=), but I think the final product is pretty good.
+
+Project Page: https://www.curseforge.com/minecraft/modpacks/the-cyborg-runner
+
+DevPlay: https://www.youtube.com/playlist?list=PLO_1VuIxogvyNODNrRaDAaeiKfJIM8K-Q
+
+*Got an issue to report about this pack? Do so [here.](https://github.com/vizthex123/viz-projects/issues) Don't forget to label it properly!*
