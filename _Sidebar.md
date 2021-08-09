@@ -16,8 +16,8 @@
 * Husbandry Hollow 2 (Still heavily WIP)
 
 ### Mods
-* [[Aurorian Items]]
-* [[CoinCraft]]
+* [Aurorian Items](https://github.com/vizthex123/AurorianItems)
+* [CoinCraft](https://github.com/vizthex123/CoinCraft)
 * [[The Essence of Everything (Mod)]]
 
 ### Scripts
