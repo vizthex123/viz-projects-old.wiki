@@ -5,7 +5,7 @@
 
 ### Modpacks
 * [[Adrift]]
-* Alchemic Discovery (probably never gonna make that one, lol)
+* Alchemical Artistry
 * [[Aurora's Adventurer]]
 * [[Capitalia]]
 * [[(The) Cyborg Runner|The Cyborg Runner]]
