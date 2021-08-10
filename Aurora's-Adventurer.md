@@ -15,6 +15,7 @@ It is quite bloated, but it's not bad.
 * This modpack was the first I made with copious amounts of CraftTweaker scripting.
 * This is the only modpack I've made that doesn't use ContentTweaker for its custom items.
 * I was originally going to use ContentTweaker for the custom items, but ended up making the [Aurorian Items](https://www.curseforge.com/minecraft/mc-mods/aurorian-items) mod instead (in MCreator, of all things...) since I couldn't figure out how to use it.
+* [Watcher](https://discord.com/channels/758106282481156146/758113110430449736/832710609539563571) on Discord was the first person to beat the modpack (that I know of at least)
 * This page has the most trivia out of the entire wiki.
 
 
