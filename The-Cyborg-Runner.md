@@ -16,6 +16,8 @@ For this modpack, I just combined my love for cyborgs, lore/story, and Minecraft
 ## Links
 Project Page: https://www.curseforge.com/minecraft/modpacks/the-cyborg-runner
 
+Trello Board: https://trello.com/b/IBMvD0r8/the-cyborg-runner
+
 DevPlay: https://www.youtube.com/playlist?list=PLO_1VuIxogvyNODNrRaDAaeiKfJIM8K-Q
 
 Lore: https://github.com/vizthex123/viz-projects/tree/main/cyborg-runner/lore
