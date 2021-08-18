@@ -15,6 +15,8 @@ Just watch out for all the enemies [Lycanites' Mobs](https://www.curseforge.com/
 ### Links
 Project Page: https://www.curseforge.com/minecraft/modpacks/adrift
 
+Trello Board: https://trello.com/b/1MTBdn2y/adrift
+
 Lore: https://github.com/vizthex123/viz-projects/tree/main/adrift/lore
 
 *Got an issue to report about this project? Do so [here.](https://github.com/vizthex123/viz-projects/issues) Don't forget to label it properly!*
