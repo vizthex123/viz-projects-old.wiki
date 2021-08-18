@@ -14,4 +14,6 @@ You start in the Nether and have to work your way out.
 ### Links
 Project Page: https://www.curseforge.com/minecraft/modpacks/netherium
 
+Trello Board: https://trello.com/b/ypF9VBF1/netherium
+
 *Got an issue to report about this project? Do so [here.](https://github.com/vizthex123/viz-projects/issues) Don't forget to label it properly!*
