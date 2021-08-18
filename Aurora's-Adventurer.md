@@ -22,6 +22,8 @@ It is quite bloated, but it's not bad.
 ### Links
 Project Page: https://www.curseforge.com/minecraft/modpacks/auroras-adventurer
 
+Trello Board: https://trello.com/b/cfO9UrSb/auroras-adventurer
+
 Lore: https://github.com/vizthex123/viz-projects/tree/main/auroras-adventurer/lore
 
 
