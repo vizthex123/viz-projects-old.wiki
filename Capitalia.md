@@ -25,6 +25,8 @@ There's even ranks you can get, and I think my base is still intact (if you want
 ### Links
 Project Page: https://www.curseforge.com/minecraft/modpacks/capitalia
 
+Trello Board: https://trello.com/b/GfOgKlbt/capitalia
+
 Tutorials I made: https://www.youtube.com/playlist?list=PLO_1VuIxogvx_aNvAET2NoX4HKQae2NAO
 
 *Got an issue to report about this pack? Do so [here.](https://github.com/vizthex123/viz-projects/issues) Don't forget to label it properly!*
