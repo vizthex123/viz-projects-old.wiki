@@ -18,4 +18,6 @@ Once you gather enough materials, you can compress them into an Alchemical Sampl
 ### Links:
 Project Page: https://www.curseforge.com/minecraft/modpacks/alchemical-artistry
 
+Trello Board: https://trello.com/b/lPye3xXF/alchemical-artistry
+
 *Got an issue to report about this pack? Do so [here](https://github.com/vizthex123/viz-projects/issues). Don't forget to label it properly!*
