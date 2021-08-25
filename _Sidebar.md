@@ -33,9 +33,9 @@
 * [[Tinker's Heart Conversions]]
 * [[Tinker's Smeltery Recipes]]
 
-### My External Links
+### External Links
 * [CurseForge](https://www.curseforge.com/members/vizthex/projects)
 * [YouTube](https://www.youtube.com/channel/UCpmUsPSOUf2082ugeybFPbg/videos)
 * [Twitter](https://twitter.com/ytvizthex)
-* [Twitch](https://www.twitch.tv/)
+* [Twitch](https://www.twitch.tv)
 * [And I guess you can simp for me on Patreon if you want?](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
