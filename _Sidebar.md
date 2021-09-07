@@ -4,15 +4,14 @@
 * [[About Me]]
 
 ### Modpacks
+* [[(The) Cyborg Runner|The Cyborg Runner]]
 * [[Adrift]]
 * [[Alchemical Artistry]]
 * [[Aurora's Adventurer]]
 * [[Capitalia]]
-* Husbandry Hollow (Still heavily WIP)
-* Husbandry Hollow 2 (Still heavily WIP)
 * [[Netherium]]
 * [[Phantom Factories]]
-* [[(The) Cyborg Runner|The Cyborg Runner]]
+* Satiscraftery (Barely even started on)
 * [[The Essence of Everything]]
 
 ### Mods
