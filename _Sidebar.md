@@ -4,15 +4,14 @@
 * [[About Me]]
 
 ### Modpacks
-* [[(The) Cyborg Runner|The Cyborg Runner]]
 * [[Adrift]]
 * [[Alchemical Artistry]]
 * [[Aurora's Adventurer]]
 * [[Capitalia]]
+* [[(The) Cyborg Runner|The Cyborg Runner]]
+* [[The Essence of Everything]]
 * [[Netherium]]
 * [[Phantom Factories]]
-* Satiscraftery (Barely even started on)
-* [[The Essence of Everything]]
 
 ### Mods
 * [Aurorian Items](https://github.com/vizthex123/AurorianItems)
