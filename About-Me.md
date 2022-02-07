@@ -31,4 +31,5 @@ Think that's about it, but ask me on [Discord](https://discord.gg/NtwzA6X) if yo
 * [YouTube](https://www.youtube.com/channel/UCpmUsPSOUf2082ugeybFPbg/videos)
 * [Twitter](https://twitter.com/ytvizthex)
 * [Twitch](https://www.twitch.tv/vizthex)
-* [Tip Jar](https://ko-fi.com/vizthex) (if you wanna donate a bit as a thank-you or what have you. Might even get a special something out of it).
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O5O1ADTG2)
