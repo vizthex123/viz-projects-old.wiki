@@ -9,9 +9,9 @@ Think that's about it, but ask me on [Discord](https://discord.gg/NtwzA6X) if yo
 
 ### Trivia
 * Why add this section on an "About Me" page instead of just saying things? I like trivia, and it's my wiki. So deal with it, I guess?
-* I love wikis, as evident by me making like 2 dozen pages in a couple of days. And also making 2 wikis for other games. ([Peglin](https://peglin.fandom.com/wiki/Peglin_Wiki) and [Jupiter Moons: Mecha](https://jupiter-moons.fandom.com/wiki/Jupiter_Moons_Mecha_Wiki))
-* Speaking of wikis, I overhauled the entire [Aurorian Mod wiki](https://aurorian.fandom.com/wiki/Aurorian_Mod_Wiki) in just under a day (Since Elise is *very* bad at writing wiki pages).
-* My birthday is December 2nd, 2000. Maybe gift me Discord nitro or something? ;) (You can actually [donate here](https://ko-fi.com/vizthex)e if you want to).
+* I love wikis, as evident by me making like 2 dozen pages in a couple of days. And also making wikis for other games. (the main ones being [Peglin](https://peglin.fandom.com/wiki/Peglin_Wiki) and [Jupiter Moons: Mecha](https://jupiter-moons.fandom.com/wiki/Jupiter_Moons_Mecha_Wiki))
+* Speaking of wikis, I overhauled the entire [Aurorian Mod wiki](https://github.com/shiroroku/TheAurorian/wiki) in just under a day (Since Elise is *very* bad at writing wiki pages), and later ported it to [Fandom](https://aurorian.fandom.com/wiki/Aurorian_Mod_Wiki).
+* My birthday is December 2nd, 2000. Maybe gift me Discord nitro or something? ;) (You can actually [donate here](https://ko-fi.com/vizthex) if you want to).
 * My favourite colour is purple.
 * I spell things properly, as you can see above.
 * I drink several cups of tea a day.
@@ -19,7 +19,7 @@ Think that's about it, but ask me on [Discord](https://discord.gg/NtwzA6X) if yo
 * My all-time favourite game is Hollow Knight (though it is tied with Deep Rock Galactic).
 * I've written all the trivia on every page from memory. (You can kind of tell by looking at the revision history)
 * I modded minecraft about 5 minutes after I first got it.
-* The first YouTube channel I ever subscribed to was [direwolf20.](https://www.youtube.com/user/direwolf20). He's also how I got into modding Minecraft, and the game in general.
+* The first YouTube channel I ever subscribed to was [direwolf20](https://www.youtube.com/user/direwolf20). He's also how I got into modding Minecraft, and the game in general.
 * I have several favourite mods. [NEI](https://www.curseforge.com/minecraft/mc-mods/notenoughitems)/[JEI](https://www.curseforge.com/minecraft/mc-mods/jei), [InventoryTweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks), and [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) are all tied for number 1.
 * As for content mods, I really can't decide. It kind of depends on the Minecraft version.
 * My favourite Minecraft version is 1.12.2 (hence why most of my packs are for it, lol), as it has a good variety of mods while also being semi-modern.
