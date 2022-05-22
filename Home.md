@@ -1,3 +1,5 @@
+**[THE WIKI HAS BEEN MIGRATED TO FANDOM!](https://raddev.fandom.com/wiki/Radiance_Development_Wiki)**
+
 Welcome to the wiki for my projects!
 
 Most of it will probably be links to YouTube tutorials I've made.
