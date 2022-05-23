@@ -1,3 +1,5 @@
+*Migrated to Fandom wiki: https://raddev.fandom.com/wiki/Capitalia*
+
 **Capitalia** was inspired by [Factorio](https://store.steampowered.com/app/427520/Factorio/), (which is a game I greatly enjoy) and the [Ferret Business modpack](https://www.curseforge.com/minecraft/modpacks/the-ferret-business) (which was one of the first ones I ever played.)
 
 Your main goal is to collect & sell enough materials to gather $1,000,000. After that, you're kind of free to do whatever.
