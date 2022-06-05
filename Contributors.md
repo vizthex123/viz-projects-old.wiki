@@ -1,3 +1,5 @@
+_Migrated to the Fandom wiki: https://raddev.fandom.com/wiki/Category:Contributors_
+
 A list of people who have contributed a good amount to one or more project(s).
 
 Or just stand out for some other reason.
