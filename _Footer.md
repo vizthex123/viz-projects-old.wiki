@@ -1,5 +1,5 @@
 [Join the Discord!](https://discord.gg/NtwzA6X)
 
-[My YouTube Channel](https://www.youtube.com/channel/UCpmUsPSOUf2082ugeybFPbg)
+[My YouTube Channel](https://www.youtube.com/@vizthex)
 
-[Tip Jar](https://ko-fi.com/vizthex) (if you wanna donate a bit as a thank-you or something. You might get a special something out of it too).
+[Tip Jar](https://ko-fi.com/vizthex) _(Donators get some discord perks!)_
