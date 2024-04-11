@@ -24,6 +24,7 @@
 ### [[Scripts]]
 * [[Bio & Protein Reactor Compat]]
 * [[Craftable Nether Star]]
+* [[Extreme Reactors Name Fixer]]
 * [[Forestry Backpack Name Fixer]]
 * [[Mekanism Paxel Durability Increase]]
 * [[Pre-Enchanted Empowered Armour]]
