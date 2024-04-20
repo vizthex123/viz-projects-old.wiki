@@ -1,11 +1,8 @@
-This mod was made for [[The Essence of Everything]], and my brother helped me with the textures/concepting.
+This mod was made for [[The Essence of Everything]], with [XDFlame](https://www.curseforge.com/members/xdflame/projects) doing the textures and some coding.
 
-It adds an armour set, and an item called The Essence of Everything.
-
-Was written in MCreator.
+It adds The Essence of Everything and an armour set that you can craft using it.
 
 
 ### Links
-Project Page: https://www.curseforge.com/minecraft/mc-mods/teoe-mod
-
-*I don't support this mod at all, sorry!*
+* [Issue Tracker](https://curseforge.com/minecraft/mc-mods/teoe-mod/issues)
+* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/teoe-mod)
