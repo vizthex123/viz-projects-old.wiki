@@ -40,7 +40,7 @@
 
 ### Misc
 * [[Notepad++ ZenScript Syntax Highlighter]]
-
+* [[Vertical Nuggets]]
 
 ### External Links
 * [CurseForge](https://www.curseforge.com/members/vizthex/projects)
