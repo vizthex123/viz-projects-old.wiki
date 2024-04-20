@@ -5,10 +5,12 @@
 
 ### [[Modpacks]]
 * [[Adrift]]
+* [[Adventurous Archeology]]
 * [[Alchemical Artistry]]
 * [[Aurora's Adventurer]]
 * [[Capitalia]]
-* [[(The) Cyborg Runner|The Cyborg Runner]]
+* [[The Cyborg Runner]]
+* [[Escape the Dark]]
 * [[The Essence of Everything]]
 * [[The Essence of Everything: Quintessence]]
 * [[From Ground to Sky]]
@@ -35,6 +37,10 @@
 * [[Smeltable Vanilla Items]]
 * [[Tinker's Heart Conversions]]
 * [[Tinker's Smeltery Recipes]]
+
+### Misc
+* [[Notepad++ ZenScript Syntax Highlighter]]
+
 
 ### External Links
 * [CurseForge](https://www.curseforge.com/members/vizthex/projects)
