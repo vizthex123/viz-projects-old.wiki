@@ -18,6 +18,9 @@
 * [[Phantom Factories]]
 * [[Vanilla++]]
 
+### [[Datapacks]]
+* [[Modded Data Models]]
+
 ### [[Mods]]
 * [[Aurorian Items]]
 * [[CoinCraft]]
