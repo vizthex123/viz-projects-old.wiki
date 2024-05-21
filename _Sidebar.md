@@ -1,5 +1,5 @@
 ## Pages
-* [[Home]] (but why though?)
+* [[Home]]
 * [[Contributors]]
 * [[About Me]]
 
@@ -16,7 +16,7 @@
 * [[From Ground to Sky]]
 * [[Netherium]]
 * [[Phantom Factories]]
-* [[Vanilla++]]
+* [[Vanilla++|Vanilla Plus Plus]]
 
 ### [[Datapacks]]
 * [[Modded Data Models]]
@@ -42,7 +42,7 @@
 * [[Tinker's Smeltery Recipes]]
 
 ### Misc
-* [[Notepad++ ZenScript Syntax Highlighter]]
+* [[Notepad++ ZenScript Syntax Highlighter|Notepad Plus Plus ZenScript Syntax Highlighter]]
 * [[Vertical Nuggets]]
 
 ### External Links
