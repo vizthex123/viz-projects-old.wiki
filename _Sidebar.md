@@ -3,30 +3,39 @@
 * [[Contributors]]
 * [[About Me]]
 
-### [[Modpacks]]
+
+## [[Modpacks]]
 * [[Adrift]]
 * [[Adventurous Archeology]]
 * [[Alchemical Artistry]]
+* [[Alchemical Artistry: Replicant]]
 * [[Aurora's Adventurer]]
 * [[Capitalia]]
 * [[The Cyborg Runner]]
-* [[Escape the Dark]]
 * [[The Essence of Everything]]
 * [[The Essence of Everything: Quintessence]]
-* [[From Ground to Sky]]
+* [[High-Tech Revolution]]
 * [[Netherium]]
-* [[Phantom Factories]]
 * [[Vanilla++|Vanilla Plus Plus]]
 
-### [[Datapacks]]
+
+### Abandoned
+* [[From Ground to Sky]]
+* [[Escape the Dark]]
+* [[Phantom Factories]]
+
+
+## [[Datapacks]]
 * [[Extra Data Models]]
 
-### [[Mods]]
+
+## [[Mods]]
 * [[Aurorian Items]]
 * [[CoinCraft]]
 * [[The Essence of Everything (Mod)]]
 
-### [[Scripts]]
+
+## [[Scripts]]
 * [[Bio & Protein Reactor Compat]]
 * [[Craftable Nether Star]]
 * [[Extreme Reactors Name Fixer]]
@@ -41,11 +50,13 @@
 * [[Tinker's Heart Conversions]]
 * [[Tinker's Smeltery Recipes]]
 
-### Misc
+
+## Misc
 * [[Notepad++ ZenScript Syntax Highlighter|Notepad Plus Plus ZenScript Syntax Highlighter]]
 * [[Vertical Nuggets]]
 
-### External Links
+
+## External Links
 * [CurseForge](https://www.curseforge.com/members/vizthex/projects)
 * [Modrinth](https://modrinth.com/user/vizthex)
 * [YouTube](https://www.youtube.com/@vizthex)
