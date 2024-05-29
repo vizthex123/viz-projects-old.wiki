@@ -1,6 +1,12 @@
 A list of all my modpack, divided by game version
 
+## 1.20.1
+* [[Adventurous Archeology]]
+* [[Alchemical Artistry: Replicant]]
+* [[High-Tech Revolution]]
+
 ## 1.19.2
+* [[Escape the Dark]]
 * [[Vanilla++]]
 
 ## 1.18.2
