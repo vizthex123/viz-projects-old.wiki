@@ -19,7 +19,7 @@
 * [[Vanilla++|Vanilla Plus Plus]]
 
 ### [[Datapacks]]
-* [[Modded Data Models]]
+* [[Extra Data Models]]
 
 ### [[Mods]]
 * [[Aurorian Items]]
