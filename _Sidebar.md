@@ -1,7 +1,8 @@
 ## Pages
 * [[Home]]
-* [[Contributors]]
 * [[About Me]]
+* [[Contributors]]
+* [New wiki can be found here!](https://radiancemodding.wiki.gg/wiki/Radiance_Modding_Wiki)
 
 
 ## [[Modpacks]]
@@ -14,7 +15,7 @@
 * [[The Cyborg Runner]]
 * [[The Essence of Everything]]
 * [[The Essence of Everything: Quintessence]]
-* [[High-Tech Revolution]]
+* [[Hi-Tech Revolution]]
 * [[Netherium]]
 * [[Vanilla++|Vanilla Plus Plus]]
 
@@ -25,8 +26,14 @@
 * [[Phantom Factories]]
 
 
+
 ## [[Datapacks]]
 * [[Extra Data Models]]
+
+
+## [[Resource packs]]
+* [[Extra Data Models Trivia]]
+
 
 
 ## [[Mods]]
@@ -63,3 +70,4 @@
 * [Twitter](https://twitter.com/ytvizthex)
 * [Twitch](https://www.twitch.tv/vizthex)
 * [Tip Jar](https://ko-fi.com/vizthex)
+* [Patreon](https://www.patreon.com/c/vizthex)
